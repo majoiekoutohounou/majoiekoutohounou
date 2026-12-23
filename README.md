@@ -1,35 +1,29 @@
-# Portfolio - Majoie Koutohounou
+# Majoie Koutohounou
+**AI Business Analyst · Credit Risk · AWS**
 
-🎯 **Rédactrice Web SEO & Cheffe de Projet Digitale**
+I help teams decide what an AI agent should do, what must stay human, and how to check that its answers are right.
 
-Bienvenue sur mon portfolio professionnel présentant mes compétences en rédaction web SEO, gestion de projet digital et mes réalisations.
+*Je conçois des agents IA qui transforment les données d'une entreprise en décisions, en partant toujours du métier.*
 
-## 🚀 Compétences
+### Featured project
+**[Credit Risk Analyst Agent](https://github.com/JOYCE5464/sba-credit-agent)** (in progress)
+Which small-business loans deserve a human review? Built on 403,248 public US loans. Main finding: targeting defaults and targeting money lost lead to two different reviews.
 
-- **Rédaction SEO** : Création de contenu optimisé, recherche de mots-clés, audits
-- **Gestion de projet** : Méthodologie Agile/Scrum, coordination d'équipes
-- **Stratégie digitale** : Développement de marque, marketing de contenu
-- **Outils techniques** : WordPress, Google Analytics, SEMrush, etc.
+### Other work
+- **NovaTech, trusted BI and AI governance** (AWS × Udacity training case): 499 deals, 2,240 leads and 3,000 tickets checked against a data dictionary, with a semantic layer for AI tools.
+- **Agricultural credit default in Benin** (undergraduate thesis, 2024): econometric model on household survey data.
 
-## 💼 Expériences professionnelles
+### How I work
+1. Understand the business decision
+2. Define each metric once
+3. Test the answers before anyone relies on them
 
-- **Rédactrice Web SEO** chez Proredaction
-- **Assistante WordPress** chez Skores Media
-- **Blogueuse** pour Mondoblog RFI
+### Background
+- AWS Certified AI Practitioner (2026)
+- AWS Student Builder Group Leader (2026-2027)
+- Master's in Mathematics, Economics and Statistics, African School of Economics (in progress)
+- SEO and content background with web publishers
 
-## 📁 Projets réalisés
+**Tools:** SQL, Python, Power BI, Tableau, R, Stata
 
-- Articles optimisés SEO
-- Développement de pages web HTML/CSS
-- Blog éducatif sur l'enseignement
-- Stratégies de contenu digital
-
-## 🌐 Contact
-
-- **Portfolio** : [Lien vers votre portfolio Netlify]
-- **Email** : [Votre email]
-- **LinkedIn** : [Lien vers votre profil LinkedIn]
-
----
-
-*© 2024 Majoie Koutohounou - Tous droits réservés*
+**Contact:** [LinkedIn](https://www.linkedin.com/in/majoie-koutohounou/) · [Medium](https://medium.com/@majoiekoutohounou)
