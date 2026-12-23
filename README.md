@@ -6,10 +6,10 @@ I help teams decide what an AI agent should do, what must stay human, and how to
 *Je conçois des agents IA qui transforment les données d'une entreprise en décisions, en partant toujours du métier.*
 
 ### Case studies
-- **[Which loans should a bank review first?](https://github.com/JOYCE5464/sba-credit-agent)** 403,248 real US loans, and why the obvious ranking misses the money.
-- **[Ten AI ideas, budget for three](https://github.com/JOYCE5464/ai-use-case-portfolio)** Choosing projects by cash, risk and adoption, not by enthusiasm.
-- **[Automating complaints without losing control](https://github.com/JOYCE5464/complaint-handling-ai)** What a machine may decide alone, tested on real complaints.
-- **[An AI wrote the report. Is it true?](https://github.com/JOYCE5464/verified-ai-reporting)** The checker scored 100%, then failed 13 traps out of 16.
+- **[Which loans should a bank review first?](https://github.com/majoiekoutohounou/sba-credit-agent)** 403,248 real US loans, and why the obvious ranking misses the money.
+- **[Ten AI ideas, budget for three](https://github.com/majoiekoutohounou/ai-use-case-portfolio)** Choosing projects by cash, risk and adoption, not by enthusiasm.
+- **[Automating complaints without losing control](https://github.com/majoiekoutohounou/complaint-handling-ai)** What a machine may decide alone, tested on real complaints.
+- **[An AI wrote the report. Is it true?](https://github.com/majoiekoutohounou/verified-ai-reporting)** The checker scored 100%, then failed 13 traps out of 16.
 
 *Companies are fictional. Data is public, except in the second case, where all figures are invented.*
 
