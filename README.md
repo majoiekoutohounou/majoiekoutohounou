@@ -19,21 +19,26 @@ I help teams decide what an AI agent should do, what must stay human, and how to
 - **[Most trains are on time. Why do travellers complain?](https://github.com/majoiekoutohounou/train-delays-powerbi)** Officially 83.8% on time, but 1 trip in 12 was cancelled or more than 30 minutes late.
 - **[We spent less on salaries. Did we really save money?](https://github.com/majoiekoutohounou/budget-gaps-powerbi)** New York transit: $180M under budget on payroll, $297M over on overtime. The report prepares the question to ask each manager.
 
+### Amazon Quick
+- **[The AI said $100 million. The dashboard said $707,201.](https://github.com/majoiekoutohounou/revenue-dashboard-amazon-quick)** One customer wrote to support 334 times, so the table held one sale 334 times. Six AI answers out of eight were wrong. With a 50-second film.
+- **[41% growth looked like a yes. My agent showed it was 12% a year.](https://github.com/majoiekoutohounou/asia-pacific-growth-check)** In Asia-Pacific, two countries lose most of what the eight others earn. The region needs two decisions, not one.
+
 ### Data visualisation
 - **[The Electric Clock](https://public.tableau.com/app/profile/majoie.koutohounou/viz/TheElectricClocktwoyearsofFrenchelectricity/TheElectricClock)** Two years of French electricity: how much power France still needs after wind and solar, by hour and by week. Interactive, on Tableau Public.
 - **[Twelve Hours](https://public.tableau.com/app/profile/majoie.koutohounou/viz/TwelveHours62535longwaitsinEnglandshospitals/TwelveHours)** Each light is a patient who waited more than 12 hours for a hospital bed. England, November 2026: 62,535 lights, and the sharpest rise is in the South West. Interactive, on Tableau Public.
+- **[Le temps perdu](https://public.tableau.com/app/profile/majoie.koutohounou/viz/LetempsperduayearofFrenchtraindelays/Letempsperdu)** A year of French train delays, written as a school punishment: one loop for every day lost. The official mark is 16.8 out of 20, and Paris – Bordeaux alone lost 114 days. Interactive, on Tableau Public.
 - **[What time does Santa reach you?](https://majoiekoutohounou.github.io/pere-noel/)** One thread through 147,260 towns in one night: type yours. Fifteen of Benin's 77 communes are not on his list, because the world database has no name or no population for them. A live page in French and English, with its [code](https://github.com/majoiekoutohounou/pere-noel).
 
 <p>
-  <a href="https://public.tableau.com/app/profile/majoie.koutohounou/viz/TheElectricClocktwoyearsofFrenchelectricity/TheElectricClock"><img src="docs/electric-clock.jpg" width="32%" alt="The Electric Clock: rings of colour show how much power France still needs after wind and solar, by hour and by week"></a>
-  <a href="https://public.tableau.com/app/profile/majoie.koutohounou/viz/TwelveHours62535longwaitsinEnglandshospitals/TwelveHours"><img src="docs/twelve-hours.jpg" width="32%" alt="Twelve Hours: a map of England at night, where each light is a patient who waited more than 12 hours for a hospital bed"></a>
-  <a href="https://majoiekoutohounou.github.io/pere-noel/"><img src="docs/santa-round.jpg" width="32%" alt="Santa's round: the Earth as a red glass bauble, wound with one golden thread through 147,260 towns"></a>
+  <a href="https://public.tableau.com/app/profile/majoie.koutohounou/viz/TheElectricClocktwoyearsofFrenchelectricity/TheElectricClock"><img src="docs/electric-clock.jpg" width="24%" alt="The Electric Clock: rings of colour show how much power France still needs after wind and solar, by hour and by week"></a>
+  <a href="https://public.tableau.com/app/profile/majoie.koutohounou/viz/TwelveHours62535longwaitsinEnglandshospitals/TwelveHours"><img src="docs/twelve-hours.jpg" width="24%" alt="Twelve Hours: a map of England at night, where each light is a patient who waited more than 12 hours for a hospital bed"></a>
+  <a href="https://public.tableau.com/app/profile/majoie.koutohounou/viz/LetempsperduayearofFrenchtraindelays/Letempsperdu"><img src="docs/temps-perdu.jpg" width="24%" alt="Le temps perdu: a page of French school paper with one loop of blue ink for every day of train delay, and a teacher's marks in red"></a>
+  <a href="https://majoiekoutohounou.github.io/pere-noel/"><img src="docs/santa-round.jpg" width="24%" alt="Santa's round: the Earth as a red glass bauble, wound with one golden thread through 147,260 towns"></a>
 </p>
 
-*Clients are fictional. Data is public, except in "Ten AI ideas, budget for three", where all figures are invented.*
+*Clients are fictional. Data is public, except in "Ten AI ideas, budget for three", where all figures are invented, and in the Amazon Quick projects, which use the fictional companies of an AWS × Udacity training.*
 
 ### Other work
-- **NovaTech, trusted BI and AI governance** (AWS × Udacity training case): 499 deals, 2,240 leads and 3,000 tickets checked against a data dictionary, with a semantic layer for AI tools.
 - **Agricultural credit default in Benin** (undergraduate thesis, 2024): econometric model on household survey data.
 
 ### How I work
