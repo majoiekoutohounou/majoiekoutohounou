@@ -19,6 +19,11 @@ I help teams decide what an AI agent should do, what must stay human, and how to
 - **[Most trains are on time. Why do travellers complain?](https://github.com/majoiekoutohounou/train-delays-powerbi)** Officially 83.8% on time, but 1 trip in 12 was cancelled or more than 30 minutes late.
 - **[We spent less on salaries. Did we really save money?](https://github.com/majoiekoutohounou/budget-gaps-powerbi)** New York transit: $180M under budget on payroll, $297M over on overtime. The report prepares the question to ask each manager.
 
+### Data visualisation
+- **[The Electric Clock](https://public.tableau.com/app/profile/majoie.koutohounou/viz/TheElectricClocktwoyearsofFrenchelectricity/TheElectricClock)** Two years of French electricity: how much power France still needs after wind and solar, by hour and by week. Interactive, on Tableau Public.
+
+<a href="https://public.tableau.com/app/profile/majoie.koutohounou/viz/TheElectricClocktwoyearsofFrenchelectricity/TheElectricClock"><img src="docs/electric-clock.jpg" width="420" alt="The Electric Clock: rings of colour show how much power France still needs after wind and solar, by hour and by week"></a>
+
 *Clients are fictional. Data is public, except in "Ten AI ideas, budget for three", where all figures are invented.*
 
 ### Other work
