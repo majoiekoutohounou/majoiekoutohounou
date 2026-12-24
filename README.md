@@ -10,8 +10,14 @@ I help teams decide what an AI agent should do, what must stay human, and how to
 - **[Ten AI ideas, budget for three](https://github.com/majoiekoutohounou/ai-use-case-portfolio)** Choosing projects by cash, risk and adoption, not by enthusiasm.
 - **[Automating complaints without losing control](https://github.com/majoiekoutohounou/complaint-handling-ai)** What a machine may decide alone, tested on real complaints.
 - **[An AI wrote the report. Is it true?](https://github.com/majoiekoutohounou/verified-ai-reporting)** The checker scored 100%, then failed 13 traps out of 16.
+- **[Why do we miss our deadlines?](https://github.com/majoiekoutohounou/service-desk-deadlines)** The report says 6.5% missed, the users live 30.2%. An alert at 72 hours catches almost all of them.
+- **[Is the recovery real?](https://github.com/majoiekoutohounou/public-finance-early-warning)** French departments saved more in 2025, thanks to house sales. A 20% fall in that tax would put more than half below the alert line.
 
-*Companies are fictional. Data is public, except in the second case, where all figures are invented.*
+### Power BI reports
+- **[Are patients seen in time?](https://github.com/majoiekoutohounou/ae-waits-powerbi)** Waits over 12 hours for a bed: up 23.5% in a year. The report refuses a file that does not add up.
+- **[When should the factory run its machines?](https://github.com/majoiekoutohounou/flexible-hours-powerbi)** Not always at night: from April to September, the afternoon is best on 74% of days. Data read online, with an alert of the day.
+
+*Clients are fictional. Data is public, except in "Ten AI ideas, budget for three", where all figures are invented.*
 
 ### Other work
 - **NovaTech, trusted BI and AI governance** (AWS × Udacity training case): 499 deals, 2,240 leads and 3,000 tickets checked against a data dictionary, with a semantic layer for AI tools.
