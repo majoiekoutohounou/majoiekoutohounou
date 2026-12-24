@@ -17,6 +17,7 @@ I help teams decide what an AI agent should do, what must stay human, and how to
 - **[Are patients seen in time?](https://github.com/majoiekoutohounou/ae-waits-powerbi)** Waits over 12 hours for a bed: up 23.5% in a year. The report refuses a file that does not add up.
 - **[When should the factory run its machines?](https://github.com/majoiekoutohounou/flexible-hours-powerbi)** Not always at night: from April to September, the afternoon is best on 74% of days. Data read online, with an alert of the day.
 - **[Most trains are on time. Why do travellers complain?](https://github.com/majoiekoutohounou/train-delays-powerbi)** Officially 83.8% on time, but 1 trip in 12 was cancelled or more than 30 minutes late.
+- **[We spent less on salaries. Did we really save money?](https://github.com/majoiekoutohounou/budget-gaps-powerbi)** New York transit: $180M under budget on payroll, $297M over on overtime. The report prepares the question to ask each manager.
 
 *Clients are fictional. Data is public, except in "Ten AI ideas, budget for three", where all figures are invented.*
 
