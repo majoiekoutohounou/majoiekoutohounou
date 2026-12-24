@@ -10,7 +10,7 @@ I help teams decide what an AI agent should do, what must stay human, and how to
 - **[Ten AI ideas, budget for three](https://github.com/majoiekoutohounou/ai-use-case-portfolio)** Choosing projects by cash, risk and adoption, not by enthusiasm.
 - **[Automating complaints without losing control](https://github.com/majoiekoutohounou/complaint-handling-ai)** What a machine may decide alone, tested on real complaints.
 - **[An AI wrote the report. Is it true?](https://github.com/majoiekoutohounou/verified-ai-reporting)** The checker scored 100%, then failed 13 traps out of 16.
-- **[Why do we miss our deadlines?](https://github.com/majoiekoutohounou/service-desk-deadlines)** The report says 6.5% missed, the users live 30.2%. An alert at 72 hours catches almost all of them.
+- **[Why do we miss our deadlines?](https://github.com/majoiekoutohounou/service-desk-deadlines)** The report says 6.5% are late. Counted correctly, 30.2% are. A warning sent after 72 hours catches almost all late cases.
 - **[Is the recovery real?](https://github.com/majoiekoutohounou/public-finance-early-warning)** French departments saved more in 2025, thanks to house sales. A 20% fall in that tax would put more than half below the alert line.
 
 ### Power BI reports
