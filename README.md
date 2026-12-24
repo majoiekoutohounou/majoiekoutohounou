@@ -21,8 +21,14 @@ I help teams decide what an AI agent should do, what must stay human, and how to
 
 ### Data visualisation
 - **[The Electric Clock](https://public.tableau.com/app/profile/majoie.koutohounou/viz/TheElectricClocktwoyearsofFrenchelectricity/TheElectricClock)** Two years of French electricity: how much power France still needs after wind and solar, by hour and by week. Interactive, on Tableau Public.
+- **[Twelve Hours](https://public.tableau.com/app/profile/majoie.koutohounou/viz/TwelveHours62535longwaitsinEnglandshospitals/TwelveHours)** Each light is a patient who waited more than 12 hours for a hospital bed. England, November 2026: 62,535 lights, and the sharpest rise is in the South West. Interactive, on Tableau Public.
+- **[What time does Santa reach you?](https://majoiekoutohounou.github.io/pere-noel/)** One thread through 147,260 towns in one night: type yours. Fifteen of Benin's 77 communes are not on his list, because the world database has no name or no population for them. A live page in French and English, with its [code](https://github.com/majoiekoutohounou/pere-noel).
 
-<a href="https://public.tableau.com/app/profile/majoie.koutohounou/viz/TheElectricClocktwoyearsofFrenchelectricity/TheElectricClock"><img src="docs/electric-clock.jpg" width="420" alt="The Electric Clock: rings of colour show how much power France still needs after wind and solar, by hour and by week"></a>
+<p>
+  <a href="https://public.tableau.com/app/profile/majoie.koutohounou/viz/TheElectricClocktwoyearsofFrenchelectricity/TheElectricClock"><img src="docs/electric-clock.jpg" width="32%" alt="The Electric Clock: rings of colour show how much power France still needs after wind and solar, by hour and by week"></a>
+  <a href="https://public.tableau.com/app/profile/majoie.koutohounou/viz/TwelveHours62535longwaitsinEnglandshospitals/TwelveHours"><img src="docs/twelve-hours.jpg" width="32%" alt="Twelve Hours: a map of England at night, where each light is a patient who waited more than 12 hours for a hospital bed"></a>
+  <a href="https://majoiekoutohounou.github.io/pere-noel/"><img src="docs/santa-round.jpg" width="32%" alt="Santa's round: the Earth as a red glass bauble, wound with one golden thread through 147,260 towns"></a>
+</p>
 
 *Clients are fictional. Data is public, except in "Ten AI ideas, budget for three", where all figures are invented.*
 
